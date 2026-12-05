@@ -57,3 +57,7 @@ Thumbs.db
 # Keep uploaded public images
 !/storage/app/public/
 !/storage/app/public/**
+
+# Keep TiDB public CA certificate for production
+!/storage/certificates/
+!/storage/certificates/*.pem
