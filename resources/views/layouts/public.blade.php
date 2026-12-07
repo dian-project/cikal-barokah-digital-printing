@@ -6,7 +6,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>@yield('title', 'Cikal Barokah Digital Printing')</title>
-
+   <link rel="icon" type="image/png" href="{{ asset('assets/images/logo.png') }}">
+   
     <link rel="stylesheet"
           href="{{ asset('assets/bootstrap/css/bootstrap.min.css') }}">
 
